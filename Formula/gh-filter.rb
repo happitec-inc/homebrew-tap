@@ -2,9 +2,9 @@ class GhFilter < Formula
   desc "Allowlist shim for the gh CLI that refuses out-of-org invocations"
   homepage "https://github.com/happitec-inc/gh-filter"
   url "https://github.com/happitec-inc/gh-filter.git",
-      tag:      "v0.4.0",
-      revision: "79b7533a3f49ddaf0aee8700ad8e67aa0a5269be"
-  version "0.4.0"
+      tag:      "v0.5.0",
+      revision: "6b31103d55f765102e510853aa3410e62d1e913c"
+  version "0.5.0"
   license "MIT"
 
   head "https://github.com/happitec-inc/gh-filter.git", branch: "main"
